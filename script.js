@@ -137,7 +137,7 @@ document.addEventListener("keydown", (event) => {
 // Product Object Map
 const products = {
     loaf: {
-        img: "assets/Sourdough_Loaf.png",
+        img: "assets/Sourdough_Loaf.png", //https://unsplash.com/photos/delicious-homemade-bread-loaf-freshly-sliced-on-a-wooden-board-W8Ier15yOD0
         alt: "Sourdough bread",
         name: "Sourdough Loaf",
         price: "$6.00",
@@ -153,7 +153,7 @@ const products = {
         ingredients: "Organic bread flour, Water, Sea salt"
     },
     pretzel: {
-        img: "assets/Pretzel_Rolls.png",
+        img: "assets/Pretzel_Rolls.png", //https://unsplash.com/photos/brown-bread-on-black-tray-w6K4DdrcSPM
         alt: "Pretzel rolls",
         name: "Pretzel Rolls",
         price: "$10.00",
@@ -161,7 +161,7 @@ const products = {
         ingredients: "Organic all-purpose flour, Organic unsalted butter, Water, Organic brown sugar, Yeast, Sea salt, Sea salt flakes (for topping)"
     },
     dessert: {
-        img: "assets/Dessert_Bread.png",
+        img: "assets/Dessert_Bread.png", //https://unsplash.com/photos/person-holding-bread-with-chocolate-and-milk-Nl113DhIeps
         alt: "Dessert bread",
         name: "Dessert Bread",
         price: "$8.00",
