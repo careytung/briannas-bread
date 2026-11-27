@@ -21,5 +21,7 @@ Fun aside, this site follows website best practices, such as:
 ## Enjoy! 🎉
 Check out the code files and experience the website for yourself at the GitHub Pages link!
 
+
+
 *NOTE: All images are from Unsplash and utilized under the Creative Commons License*
 
