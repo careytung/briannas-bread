@@ -214,7 +214,8 @@
         line-height: 1.25;
     }
 
-    li {
+    li,
+    button {
         font-family: var(--header);
         font-weight: 700;
         color: var(--brown);
@@ -230,6 +231,8 @@
     header {
         height: 150px;
         width: 100%;
+        display: flex;
+        justify-content: space-between;
         background: top center / 150px repeat-x url("assets/Awning.svg");
         /* https://unsplash.com/photos/person-in-blue-and-white-plaid-long-sleeve-shirt-holding-bread-p5eTjkqVcBg */
         position: fixed;
@@ -285,7 +288,6 @@
     /* Popup */
     .floating-widget {
         width: 100px;
-        height: auto;
         position: fixed;
         bottom: 20px;
         right: 20px;
@@ -293,6 +295,16 @@
         box-shadow: 5px 5px 5px var(--beige);
         cursor: var(--pointer);
         z-index: 9999;
+        padding: 0;
+        border: none;
+        background: none;
+    }
+
+    .floating-widget img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 100%;
     }
 
     #popupOverlay {
@@ -350,7 +362,7 @@
     }
 
     header>a {
-        float: left;
+        align-self: flex-start;
         margin: 1.5rem 0 0 1.5rem;
     }
 
@@ -358,12 +370,13 @@
         display: none;
     }
 
-    header button {
+    header button:first-of-type {
         width: 4rem;
-        float: right;
+        aspect-ratio: 1 / 1;
         color: var(--brown);
         font-size: 2rem;
         font-weight: bold;
+        line-height: 1;
         margin: 1.5rem 1.5rem 0 0;
     }
 
@@ -395,7 +408,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        line-height: 1;
+        font-family: Arial, sans-serif;
     }
 
     nav ul li {
@@ -408,15 +421,21 @@
         font-size: clamp(1.75rem, 2.8vw, 2.5rem);
     }
 
-    li img {
-        display: block;
-        width: 2rem;
-        height: 2rem;
+    #dark_mode {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        aspect-ratio: 1 / 1;
         padding: 0.5rem;
         background-color: var(--white);
-        border: solid 3px var(--brown);
+        border: solid 5px var(--brown);
         border-radius: 100%;
-        margin: 1rem auto 0;
+        margin: 0 auto;
+    }
+
+    #dark_mode img {
+        width: 2rem;
+        height: 2rem;
     }
 
     /* Hero Section */
@@ -535,14 +554,14 @@
         margin-bottom: 2rem;
     }
 
-    #products ul {
+    #products #product_picker {
         display: grid;
         gap: 1rem;
         grid-template-columns: repeat(4, 1fr);
 
     }
 
-    #products ul li {
+    #products div button {
         grid-column: span 2;
         background: var(--white);
         font-family: var(--paragraph);
@@ -554,7 +573,7 @@
         align-content: center;
     }
 
-    #products ul li:last-child:nth-child(odd) {
+    #products div button:last-child:nth-child(odd) {
         grid-column: 2 / span 2;
     }
 
@@ -722,8 +741,7 @@
             color: var(--brown);
         }
 
-        nav ul li img {
-            margin: 0 0 0 2rem;
+        #dark_mode {
             cursor: var(--pointer);
         }
 
@@ -876,5 +894,11 @@
                 color: var(--white);
             }
         }
+    }
+
+    /* Focus Styles */
+    :is(a, button, input, textarea, select):focus-visible {
+        outline: 3px solid var(--brown);
+        outline-offset: 2px;
     }
 }

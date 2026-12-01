@@ -13,7 +13,7 @@
 
     <!-- LINK CSS AND JS FILES ------------------------------------------------->
     <link rel="stylesheet" href="style.css">
-    <script src="obfuscated.js" defer></script>
+    <script src="script.js" defer></script>
 
     <title>Brianna's Bread</title>
 
@@ -43,7 +43,8 @@
                     <a href="#contact">Contact</a>
                 </li>
                 <li>
-                    <img src="assets/Moon.svg" alt="Moon icon to toggle light and dark mode">
+                    <button id="dark_mode"><img src="assets/Moon.svg"
+                            alt="Moon icon to toggle light and dark mode"></button>
                 </li>
             </ul>
         </nav>
@@ -52,7 +53,9 @@
     <!-- MAIN CONTENT ------------------------------------------------->
     <main>
         <!-- FLOATING WIDGET & POPUP------------------------------------------------->
-        <img src="assets/Bread_Basket.gif" alt="Bread basket animation for coupon" class="floating-widget">
+        <button id="openPopup" class="floating-widget" aria-label="Open free bread coupon">
+            <img src="assets/Bread_Basket.gif" alt="Bread basket animation for coupon">
+        </button>
         <div id="popupOverlay">
             <div id="popup">
                 <button id="closePopup" aria-label="Close popup">&times;</button>
@@ -120,9 +123,9 @@
                 </div>
 
                 <!-- PRODUCT PICKER -->
-                <ul>
+                <div id="product_picker">
                     <!-- Product buttons are populated with JavaScript -->
-                </ul>
+                </div>
                 <a href="https://forms.gle/U8L6vUCSguWUp6uK8" target="_blank">Order</a>
             </div>
         </section>
