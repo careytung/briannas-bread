@@ -240,7 +240,7 @@
 
     #hero {
         position: relative;
-        height: 100vh;
+        height: 100svh;
         padding-top: 280px;
         padding-bottom: 5rem;
         box-sizing: border-box;
@@ -732,9 +732,6 @@
         }
 
         /* Additional Adjusted Styles */
-        #hero {
-            height: 75rem;
-        }
 
         #hero div {
             float: right;
