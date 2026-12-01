@@ -732,7 +732,6 @@
         }
 
         /* Additional Adjusted Styles */
-
         #hero div {
             float: right;
             width: 20%;
@@ -755,6 +754,17 @@
 
         #about div {
             align-self: center;
+        }
+
+        #display {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+        }
+
+        #display_content h3,
+        #display_content h4,
+        #display_content p {
+            text-align: left;
         }
     }
 }
